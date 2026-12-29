@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OLI-OOP</title>
+<meta name="description" content="OLI-OOP is a private research prototype exploring conversational approaches to understanding overlooked potential.">
+<style>
+:root{--wood:#f0bf78;--ink:#1d1a33;--blue:#2742a8;--ball:#d9431e;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;color-scheme:light;background:var(--wood);color:var(--ink);font:500 17px/1.55 "Trebuchet MS",system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+h1,h2{font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(28px,4vw,40px)}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px}p{margin:0 0 14px;max-width:62ch}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header .in{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between;padding-block:12px}
+header b{font-size:24px;font-weight:800}
+nav{display:flex;flex-wrap:wrap;gap:0 20px}nav a{padding:10px 0;min-height:44px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px 40px;align-items:center;padding-block:28px 0}
+.hero p{font-size:19px;margin-top:18px}
+.go{display:inline-block;background:var(--ink);color:#fff;padding:12px 22px;border-radius:4px;text-decoration:none;font-weight:700;margin-bottom:28px}
+.hero svg{display:block;width:100%;height:auto;align-self:end}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header><div class="in"><b>OLI-OOP</b><nav aria-label="Main"><a href="#about">About</a><a href="#session">A session</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<div class="in hero"><div>
+<h1>Ten minutes of talking, to notice what a test can miss</h1>
+<p>OLI-OOP is building The 10-Minute Discussion, a short spoken assessment that explores whether structured conversations can reveal capabilities that conventional IQ testing may overlook.</p>
+<a class="go" href="#session">See how a session runs</a></div>
+<svg viewBox="0 0 600 440" role="img" aria-label="A crowd of dots on a court, with one ball rising in an arc away from them toward a hoop">
+<path d="M0 440V330H600V440Z" fill="#2742a8"/><path d="M40 440A190 150 0 0 1 420 440" fill="none" stroke="#fff" stroke-width="5"/>
+<g id="crowd" fill="#1d1a33"><circle cx="30" cy="214" r="5" opacity="0.70"/><circle cx="55" cy="214" r="6" opacity="0.79"/><circle cx="80" cy="214" r="7" opacity="0.88"/><circle cx="105" cy="214" r="5" opacity="0.97"/><circle cx="130" cy="214" r="6" opacity="0.70"/><circle cx="155" cy="214" r="7" opacity="0.79"/><circle cx="180" cy="214" r="5" opacity="0.88"/><circle cx="205" cy="214" r="6" opacity="0.97"/><circle cx="230" cy="214" r="7" opacity="0.70"/><circle cx="39" cy="231" r="5" opacity="0.79"/><circle cx="64" cy="231" r="6" opacity="0.88"/><circle cx="89" cy="231" r="7" opacity="0.97"/><circle cx="114" cy="231" r="5" opacity="0.70"/><circle cx="139" cy="231" r="6" opacity="0.79"/><circle cx="164" cy="231" r="7" opacity="0.88"/><circle cx="189" cy="231" r="5" opacity="0.97"/><circle cx="214" cy="231" r="6" opacity="0.70"/><circle cx="239" cy="231" r="7" opacity="0.79"/><circle cx="30" cy="248" r="5" opacity="0.88"/><circle cx="55" cy="248" r="6" opacity="0.97"/><circle cx="80" cy="248" r="7" opacity="0.70"/><circle cx="105" cy="248" r="5" opacity="0.79"/><circle cx="130" cy="248" r="6" opacity="0.88"/><circle cx="155" cy="248" r="7" opacity="0.97"/><circle cx="180" cy="248" r="5" opacity="0.70"/><circle cx="205" cy="248" r="6" opacity="0.79"/><circle cx="230" cy="248" r="7" opacity="0.88"/><circle cx="39" cy="265" r="5" opacity="0.97"/><circle cx="64" cy="265" r="6" opacity="0.70"/><circle cx="89" cy="265" r="7" opacity="0.79"/><circle cx="114" cy="265" r="5" opacity="0.88"/><circle cx="139" cy="265" r="6" opacity="0.97"/><circle cx="164" cy="265" r="7" opacity="0.70"/><circle cx="189" cy="265" r="5" opacity="0.79"/><circle cx="214" cy="265" r="6" opacity="0.88"/><circle cx="239" cy="265" r="7" opacity="0.97"/><circle cx="30" cy="282" r="5" opacity="0.70"/><circle cx="55" cy="282" r="6" opacity="0.79"/><circle cx="80" cy="282" r="7" opacity="0.88"/><circle cx="105" cy="282" r="5" opacity="0.97"/><circle cx="130" cy="282" r="6" opacity="0.70"/><circle cx="155" cy="282" r="7" opacity="0.79"/><circle cx="180" cy="282" r="5" opacity="0.88"/><circle cx="205" cy="282" r="6" opacity="0.97"/><circle cx="230" cy="282" r="7" opacity="0.70"/><circle cx="39" cy="299" r="5" opacity="0.79"/><circle cx="64" cy="299" r="6" opacity="0.88"/><circle cx="89" cy="299" r="7" opacity="0.97"/><circle cx="114" cy="299" r="5" opacity="0.70"/><circle cx="139" cy="299" r="6" opacity="0.79"/><circle cx="164" cy="299" r="7" opacity="0.88"/><circle cx="189" cy="299" r="5" opacity="0.97"/><circle cx="214" cy="299" r="6" opacity="0.70"/><circle cx="239" cy="299" r="7" opacity="0.79"/><circle cx="30" cy="316" r="5" opacity="0.88"/><circle cx="55" cy="316" r="6" opacity="0.97"/><circle cx="80" cy="316" r="7" opacity="0.70"/><circle cx="105" cy="316" r="5" opacity="0.79"/><circle cx="130" cy="316" r="6" opacity="0.88"/><circle cx="155" cy="316" r="7" opacity="0.97"/><circle cx="180" cy="316" r="5" opacity="0.70"/><circle cx="205" cy="316" r="6" opacity="0.79"/><circle cx="230" cy="316" r="7" opacity="0.88"/></g>
+<path d="M150 235C210 20 400 -10 488 118" fill="none" stroke="#1d1a33" stroke-width="4" stroke-dasharray="2 13" stroke-linecap="round"/>
+<path d="M560 60V440" stroke="#1d1a33" stroke-width="12"/><path d="M546 50V175" stroke="#fff" stroke-width="12"/>
+<path d="M462 162L476 228H518L532 162M480 162L506 228M514 162L488 228M468 192H526" fill="none" stroke="#fff" stroke-width="4"/>
+<path d="M456 160H546" stroke="#d9431e" stroke-width="9" stroke-linecap="round"/>
+<g transform="translate(372 52)"><circle r="37" fill="#d9431e"/><path d="M-37 0H37M0-37V37M-26-26Q-6 0-26 26M26-26Q6 0 26 26" fill="none" stroke="#1d1a33" stroke-width="3.5"/></g>
+</svg></div>
+
+<style>
+.about{background:var(--blue);color:#fff;padding-block:64px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about" id="about"><div class="in two"><h2>Potential does not always show up on paper</h2><div>
+<p>People reveal how they think when they explain, question and change direction out loud. The 10-Minute Discussion gives them room to do that, and may be adapted to more than one language in future research.</p>
+<p>The research behind it is called the Outlier Leverage Index, or OLI. Its guiding principle is â€œLimit the Angles of Approach.â€</p></div></div></section>
+
+<style>
+.ses{background:#fff;padding-block:64px}
+.bar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:32px 0 10px}
+.bar i{height:72px;background:var(--ball);color:#fff;display:grid;place-items:center;font:800 26px "Trebuchet MS",system-ui,sans-serif}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:36px}
+@media(max-width:760px){.facts{grid-template-columns:minmax(0,1fr)}.bar i{height:54px}}
+</style>
+<section class="ses" id="session"><div class="in"><h2>Six questions, answered out loud</h2>
+<div class="bar" role="img" aria-label="Six questions of up to 100 seconds each, ten minutes in total"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i></div>
+<p>Up to 100 seconds each, ten minutes in total.</p>
+<div class="facts"><div><h3>You speak</h3><p>Answers are spoken, with no multiple choice. A text-only alternative is planned.</p></div>
+<div><h3>Pauses are not counted</h3><p>A pause in the session does not use up your answer time.</p></div>
+<div><h3>Missing evidence is not a zero</h3><p>If there is not enough to go on, no total score is given.</p></div></div></div></section>
+
+<style>.lim{background:var(--ink);color:#fff;padding-block:56px}</style>
+<section class="lim"><div class="in two"><h2>This is a research prototype</h2><div>
+<p>It is not an IQ test, a diagnosis or a validated predictor of success. Its scoring is provisional and should not be used to make decisions about anyone.</p>
+<p>It uses made-up test data and is not open to participants. That will not change until an independent ethics review and security testing are complete.</p></div></div></section>
+
+<style>.pol{padding-block:64px}.pol h3{margin-top:22px}.pol h3:first-child{margin-top:0}.pol .sub{font-size:28px;margin:44px 0 12px}.pol ul{margin:0 0 14px;padding-left:22px}.note{border:2px solid;padding:12px 16px;margin-top:20px}</style>
+<section class="pol" id="privacy"><div class="in two"><div><h2>Privacy policy</h2>
+<p class="note">Draft of December 29, 2026. Details marked â€œnot yet decidedâ€ must be settled before any participant takes part.</p></div><div>
+<h3>Who we are</h3><p>OLI-OOP is the project name. Steven Hewlett Jr Holdings LLC is the proposed developer of The 10-Minute Discussion. The responsible research sponsor and data controller for any future study have not yet been finalized.</p>
+<h3>This website</h3><p>We do not ask for personal information here. The site has no accounts, forms, advertising or analytics, and the page itself sets no cookies and makes no third-party font requests. A hosting provider may keep standard server logs, such as IP addresses; the actual hosting provider and its retention practices must be confirmed before publication. If you email us, we receive your address and message.</p>
+<h3>The app today</h3><p>The app is a private prototype that uses made-up test data. It collects no real participant data and no voice recordings. Test responses and logs are stored locally. No live hosting, sign-in provider, analytics or outside AI transcription service is connected.</p>
+<h2 class="sub">The proposed research pilot</h2>
+<p>The rest of this policy describes a plan, not current practice. No participant activity, collection or recording will start until independent ethics review, approved consent and security testing are complete.</p>
+<h3>Who could take part</h3><p>Adults aged 18 or older only.</p>
+<h3>What we would collect</h3><ul><li>Answers and transcripts, labeled with a code</li><li>Confirmation that you are 18 or older</li><li>Your consent choices</li><li>Session and timing information</li><li>Reviewer ratings</li><li>Demographic information, if you choose to give it</li><li>Contact details for follow-up, if you choose to give them</li></ul>
+<h3>Voice recordings</h3><p>We would record your voice only with your separate, explicit consent. If you decline, you could use an approved text-only alternative with the microphone turned off.</p>
+<h3>Storage and deletion</h3><p>Recordings would be kept in restricted, encrypted research storage. We propose to delete each recording within 30 days after its transcript is verified, subject to ethics approval. Contact details that identify you would be stored separately from your research responses. Contact details would be removed after final approved contact or withdrawal where permitted. The production storage provider, storage region and retention periods for coded research and consent records have not yet been decided. These will be documented in the approved protocol and final policy.</p>
+<h3>Third-party services and AI</h3><p>No participant recordings, transcripts or individual research records will be sent to third-party AI services under the current plan. No advertising, sale of individual participant data or general-purpose AI training. Any new external processing would require separate review, clear disclosure and appropriate consent.</p>
+<h3>Participant choices</h3><p>Participation would be voluntary. Participants could skip, pause or withdraw without penalty; consent to optional recording, demographics and follow-up contact would be separate. Withdrawal would stop further collection. The approved procedure would explain deletion requests, any legally required retention and limits on removing information that has already been irreversibly de-identified or aggregated. The current prototype does not have a live participant deletion workflow.</p>
+<h3>Privacy inquiries</h3><p>For questions about this website or the planned app, email <a href="mailto:stevenhewlett@oli-oop.com">stevenhewlett@oli-oop.com</a>. Final study contacts, participant-rights procedures, providers and retention periods must be confirmed before participant use.</p>
+</div></div></section>
+<style>.contact{background:var(--blue);color:#fff;padding-block:56px}.contact a{overflow-wrap:anywhere}footer{background:var(--ink);color:#fff;padding-block:24px;font-size:15px}footer p{margin:0}</style>
+<section class="contact" id="contact"><div class="in two"><h2>Contact</h2><div><p>Questions about OLI-OOP or the research prototype? Reach us at <a href="mailto:stevenhewlett@oli-oop.com">stevenhewlett@oli-oop.com</a>.</p><p>We are not currently recruiting participants. Please do not send assessment responses or sensitive personal information by email.</p></div></div></section>
+</main><footer><div class="in"><p>OLI-OOP Â· Steven Hewlett Jr Holdings LLC Â· Informational research prototype</p><p><a href="#privacy">Privacy notice</a> Â· <a href="#contact">Contact</a></p></div></footer>
+</body></html>
