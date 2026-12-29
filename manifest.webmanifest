@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "OLI-OOP Info — Research & Company",
+  "short_name": "OLI-OOP Info",
+  "description": "Public research, evidence, company information and privacy notice. No assessment or participant enrollment.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF8E9",
+  "theme_color": "#FFF8E9",
+  "icons": [
+    {"src":"icons/info-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/info-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}

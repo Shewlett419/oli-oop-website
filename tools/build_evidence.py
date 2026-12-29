@@ -28,6 +28,9 @@ page = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Evidence base | OLI-OOP</title><meta name="description" content="Published statistics on the Stanford-Binet and Wechsler tests, what critics and supporters say, and how OLI-OOP plans to compare its own findings.">
 {icon}
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#FFF8E9">
+<link rel="apple-touch-icon" href="../icons/info-180.png">
 <style>{css}
 .tw{{overflow-x:auto;margin:0 0 34px}}table{{border-collapse:collapse;width:100%;min-width:680px;background:#fffdf4;font-size:15.5px}}caption{{text-align:left;font:700 23px/1.2 Georgia,serif;padding:0 0 12px}}th,td{{text-align:left;vertical-align:top;padding:12px 14px;border:1px solid var(--line)}}thead th{{background:var(--green);color:var(--ivory)}}tbody th{{width:22%}}td:nth-child(2){{width:22%}}.caseg{{gap:18px;color:var(--green)}}.caseg .card h3{{color:var(--green)}}.caseg .card p{{color:var(--ink)}}table.sm{{min-width:0;margin-bottom:12px}}.dark .roadmap li::before{{background:var(--green)}}.ref{{font-size:13px;white-space:nowrap}}.refs li{{margin-bottom:10px;font-size:15.5px}}.stack{{display:grid;gap:18px}}
 </style></head><body><a class="skip" href="#main">Skip to content</a>
