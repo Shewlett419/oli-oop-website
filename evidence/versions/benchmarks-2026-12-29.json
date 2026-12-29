@@ -1,0 +1,659 @@
+{
+ "schema_version": "1.0.0",
+ "dataset_version": "2026-12-29",
+ "last_reviewed": "2026-12-29",
+ "last_reviewed_display": "December 29, 2026",
+ "scope": "Summary statistics from published sources. Contains no test items, norm tables, individual records or OLI-OOP results. Selected sources, not a systematic review.",
+ "oli_status": {
+  "participant_data_available": false,
+  "comparison_enabled": false,
+  "iq_conversion_allowed": false,
+  "enable_requires": [
+   "independent ethics approval",
+   "participant consent to comparison",
+   "same participants complete both measures",
+   "preregistered analysis plan"
+  ]
+ },
+ "use_case": [
+  {
+   "title": "Access changes who is found",
+   "compare": "3.3% identified by referral, 5.5% after everyone was tested",
+   "gap": "Capable students can be missed before any test is given.",
+   "use": "For educators: study whether a short, open conversation could help decide who deserves a closer look.",
+   "sources": [
+    "card",
+    "nber"
+   ]
+  },
+  {
+   "title": "Scores leave a lot unexplained",
+   "compare": ".54 with school grades, .22 with job performance",
+   "gap": "Squared, those links account for about 29% and 5% of the differences between people.",
+   "use": "For researchers: test whether observed reasoning, persistence and judgment add anything beyond a score.",
+   "sources": [
+    "roth",
+    "sackett"
+   ]
+  },
+  {
+   "title": "Good tests can still disagree",
+   "compare": "Correlations of .78 to .88, yet 14% scored more than 15 points higher on one test",
+   "gap": "A single score on a single day can depend on which test was used.",
+   "use": "For institutions: collect repeated, documented observations next to established measures.",
+   "sources": [
+    "baum"
+   ]
+  },
+  {
+   "title": "People and norms change",
+   "compare": "1 to 5 points per school year, 2.31 points per decade",
+   "gap": "A result is a snapshot, and its comparison group ages too.",
+   "use": "For long-term studies: follow the same people under recorded versions, so change can be examined.",
+   "sources": [
+    "ritchie",
+    "trahan"
+   ]
+  }
+ ],
+ "learning_cycle": [
+  {
+   "name": "Search",
+   "text": "Look for new peer-reviewed studies and test editions at least once a year."
+  },
+  {
+   "name": "Propose",
+   "text": "Record each new figure with its source, publication date, population and limits."
+  },
+  {
+   "name": "Review",
+   "text": "A different person checks it. Software can suggest a change but cannot approve one."
+  },
+  {
+   "name": "Release",
+   "text": "Publish a new numbered version and keep the old ones, so past findings can be re-run."
+  },
+  {
+   "name": "Learn",
+   "text": "Once research is approved, use each year of results to refine questions and rater training, and to propose scoring changes. New scoring gets a new version and is tested on new data."
+  }
+ ],
+ "projections": {
+  "status": "Illustration of statistical precision. Not a forecast and not OLI-OOP data.",
+  "precision_by_people": {
+   "assumed_correlation": 0.5,
+   "ranges_95": [
+    {
+     "n": 50,
+     "low": 0.26,
+     "high": 0.68
+    },
+    {
+     "n": 200,
+     "low": 0.39,
+     "high": 0.6
+    },
+    {
+     "n": 1000,
+     "low": 0.45,
+     "high": 0.55
+    }
+   ]
+  },
+  "reliability_by_sessions": {
+   "assumed_single_session": 0.6,
+   "values": [
+    {
+     "sessions": 1,
+     "value": 0.6
+    },
+    {
+     "sessions": 2,
+     "value": 0.75
+    },
+    {
+     "sessions": 3,
+     "value": 0.82
+    },
+    {
+     "sessions": 5,
+     "value": 0.88
+    }
+   ]
+  }
+ },
+ "comparison_rules": [
+  {
+   "id": "same_people",
+   "name": "Compare the same people",
+   "text": "An OLI-OOP result can be linked to an established test only when the same consenting adults take both. Published averages alone cannot show that."
+  },
+  {
+   "id": "open_measure_first",
+   "name": "Start with an open measure",
+   "text": "The International Cognitive Ability Resource is free for research, and its data from about 97,000 people is open. It is a practical first comparison. Stanford-Binet and Wechsler tests need licensed materials and qualified examiners."
+  },
+  {
+   "id": "no_conversion",
+   "name": "Never convert to IQ",
+   "text": "OLI-OOP observations will not be turned into an IQ score or an IQ estimate."
+  },
+  {
+   "id": "track_time",
+   "name": "Separate growth from practice",
+   "text": "Repeat sessions will be compared with published stability, practice and schooling effects before any change is called growth."
+  },
+  {
+   "id": "check_fairness",
+   "name": "Check for fairness",
+   "text": "Results would be checked across age, language, schooling and background, with small groups withheld to protect privacy."
+  },
+  {
+   "id": "publish_all",
+   "name": "Report what does not work",
+   "text": "Weak, null and unfavorable comparisons will be reported alongside favorable ones, with every benchmark version recorded."
+  }
+ ],
+ "benchmarks": [
+  {
+   "id": "sb5_norm",
+   "group": "tests",
+   "measure": "Stanford-Binet 5: size and age range",
+   "display": "4,800 people, ages 2 to 85",
+   "population": "US sample matched to census figures",
+   "caution": "The norms date from the 2003 edition, so they are now over 20 years old.",
+   "sources": [
+    "sb5"
+   ],
+   "values": {
+    "n": 4800,
+    "age_min": 2,
+    "age_max": 85
+   },
+   "published": "2003"
+  },
+  {
+   "id": "sb5_rel",
+   "group": "tests",
+   "measure": "Stanford-Binet 5: reliability",
+   "display": ".95 to .98",
+   "population": "IQ composites, averaged across ages",
+   "caution": "High reliability means consistent scores. It does not prove what the score means.",
+   "sources": [
+    "sb5"
+   ],
+   "values": {
+    "reliability_min": 0.95,
+    "reliability_max": 0.98
+   },
+   "published": "2003"
+  },
+  {
+   "id": "wais5_norm",
+   "group": "tests",
+   "measure": "WAIS-5 (Wechsler, adults): size and age range",
+   "display": "2,020 people, ages 16 to 90",
+   "population": "US sample tested in 2023 and early 2024: 180 per age band to 69, then 100 per band",
+   "caution": "Older age bands rest on fewer people.",
+   "sources": [
+    "winter"
+   ],
+   "values": {
+    "n": 2020,
+    "age_min": 16,
+    "age_max": 90
+   },
+   "published": "2024"
+  },
+  {
+   "id": "wisc_sb5_asd",
+   "group": "agreement",
+   "measure": "WISC-IV and Stanford-Binet 5",
+   "display": "r = .78 to .88",
+   "population": "40 young people aged 10 to 16 with autism",
+   "caution": "14% scored more than 15 points higher on the Stanford-Binet. Small, specific sample.",
+   "sources": [
+    "baum"
+   ],
+   "values": {
+    "r_min": 0.78,
+    "r_max": 0.88,
+    "n": 40
+   },
+   "published": "2015"
+  },
+  {
+   "id": "wisc_sb5_teens",
+   "group": "agreement",
+   "measure": "WISC-IV and Stanford-Binet 5",
+   "display": "WISC-IV scores significantly higher",
+   "population": "30 typically developing adolescents aged 12 to 14",
+   "caution": "Some individual gaps were large. The authors concluded the two tests are not interchangeable.",
+   "sources": [
+    "teens"
+   ],
+   "values": {
+    "n": 30
+   },
+   "published": "2012"
+  },
+  {
+   "id": "icar_wais4",
+   "group": "agreement",
+   "measure": "Open ICAR test and WAIS-IV",
+   "display": "r = .81",
+   "population": "97 students",
+   "caution": "Encouraging for a free research measure, but a small convenience sample.",
+   "sources": [
+    "icar16"
+   ],
+   "values": {
+    "r": 0.81,
+    "n": 97
+   },
+   "published": "2020"
+  },
+  {
+   "id": "wais_sb_older",
+   "group": "agreement",
+   "measure": "Older WAIS and Stanford-Binet editions",
+   "display": "WAIS 16.7 points higher on average",
+   "population": "74 adults with intellectual disability",
+   "caution": "Records review that did not include the Stanford-Binet 5 or WAIS-IV. It cannot say which test is right.",
+   "sources": [
+    "silverman"
+   ],
+   "values": {
+    "r": 0.818,
+    "mean_difference_wechsler_minus_sb": 16.7,
+    "n": 74
+   },
+   "published": "2010"
+  },
+  {
+   "id": "wais4_wais5",
+   "group": "agreement",
+   "measure": "WAIS-IV and WAIS-5",
+   "display": "r = .92, with the WAIS-5 1.9 points lower",
+   "population": "186 people aged 16 to 90",
+   "caution": "Taking a second test brings practice effects.",
+   "sources": [
+    "winter"
+   ],
+   "values": {
+    "r": 0.92,
+    "mean_difference_new_minus_old": -1.9,
+    "n": 186
+   },
+   "published": "2024"
+  },
+  {
+   "id": "flynn",
+   "group": "time",
+   "measure": "Rise in scores over time (Flynn effect)",
+   "display": "2.31 points per decade",
+   "population": "285 studies, 14,031 people",
+   "caution": "Old norms can inflate scores. The WAIS-5 studies found a slower rise, 1.2 points per decade.",
+   "sources": [
+    "trahan",
+    "winter"
+   ],
+   "values": {
+    "points_per_decade": 2.31,
+    "ci95": [
+     1.99,
+     2.64
+    ],
+    "k": 285,
+    "n": 14031
+   },
+   "published": "2014"
+  },
+  {
+   "id": "stability",
+   "group": "time",
+   "measure": "Stability of rank after 5 years",
+   "display": "ρ = .76 at age 20",
+   "population": "205 long-term studies, 87,408 people",
+   "caution": "Stability is low in preschool children and rises through childhood.",
+   "sources": [
+    "breit"
+   ],
+   "values": {
+    "rho": 0.76,
+    "age": 20,
+    "interval_years": 5,
+    "k": 205,
+    "n": 87408
+   },
+   "published": "2024"
+  },
+  {
+   "id": "schooling",
+   "group": "time",
+   "measure": "Effect of one more year of school",
+   "display": "About 1 to 5 IQ points",
+   "population": "42 data sets, over 600,000 people",
+   "caution": "The estimate depends on the study design.",
+   "sources": [
+    "ritchie"
+   ],
+   "values": {
+    "points_min": 1,
+    "points_max": 5,
+    "datasets": 42
+   },
+   "published": "2018"
+  },
+  {
+   "id": "screening",
+   "group": "groups",
+   "measure": "Testing every child instead of waiting for referrals",
+   "display": "Gifted identification rose from 3.3% to 5.5%",
+   "population": "One large, diverse US school district",
+   "caution": "Hispanic students identified rose 130% and Black students 80%. The IQ standard did not change: the gap was in who got referred.",
+   "sources": [
+    "card",
+    "nber"
+   ],
+   "values": {
+    "before_pct": 3.3,
+    "after_pct": 5.5
+   },
+   "published": "2016"
+  },
+  {
+   "id": "gap_trend",
+   "group": "groups",
+   "measure": "Change in the Black–White score gap, 1972 to 2002",
+   "display": "Narrowed by 4 to 7 points",
+   "population": "Nine US norming samples across four tests",
+   "caution": "The size of the change was disputed by other researchers. Group averages say nothing about an individual.",
+   "sources": [
+    "dickens",
+    "dickensr"
+   ],
+   "values": {
+    "points_min": 4,
+    "points_max": 7,
+    "year_from": 1972,
+    "year_to": 2002
+   },
+   "published": "2006"
+  },
+  {
+   "id": "school_latent",
+   "group": "outcomes",
+   "measure": "Ability at 11 and exam results at 16",
+   "display": "r = .81",
+   "population": "More than 70,000 children in England",
+   "caution": "This links two statistically estimated traits, so it is higher than a link between raw scores.",
+   "sources": [
+    "deary"
+   ],
+   "values": {
+    "r": 0.81,
+    "n_min": 70000
+   },
+   "published": "2007"
+  },
+  {
+   "id": "school_grades",
+   "group": "outcomes",
+   "measure": "Test scores and school grades",
+   "display": "ρ = .54",
+   "population": "240 samples, 105,185 students",
+   "caution": "Corrected for measurement limits. Much of what shapes grades lies outside the test.",
+   "sources": [
+    "roth"
+   ],
+   "values": {
+    "rho": 0.54,
+    "k": 240,
+    "n": 105185
+   },
+   "published": "2015"
+  },
+  {
+   "id": "jobs",
+   "group": "outcomes",
+   "measure": "General ability and job performance",
+   "display": ".16 observed, .22 corrected",
+   "population": "153 samples from this century, 40,740 workers",
+   "caution": "Earlier estimates were about .50. How to correct these figures is still argued over.",
+   "sources": [
+    "sackett",
+    "rejoinder"
+   ],
+   "values": {
+    "r_observed": 0.16,
+    "r_corrected": 0.22,
+    "k": 153,
+    "n": 40740
+   },
+   "published": "2023"
+  }
+ ],
+ "positions": [
+  {
+   "side": "caution",
+   "title": "The theory is unsettled",
+   "text": "Psychologists Ken Richardson and Sarah Norgate argue that IQ tests lack an agreed model of what they measure, and that the job-performance evidence is weaker than often claimed.",
+   "sources": [
+    "richardson"
+   ]
+  },
+  {
+   "side": "caution",
+   "title": "Circumstances shape scores",
+   "text": "Sociologists led by Claude Fischer re-analyzed the data behind The Bell Curve. They concluded that social conditions matter more to economic fortune than IQ does.",
+   "sources": [
+    "fischer"
+   ]
+  },
+  {
+   "side": "caution",
+   "title": "Environment has real effects",
+   "text": "A review by Richard Nisbett and colleagues stressed the influence of environment, and reported that the heritability of IQ varies with social class.",
+   "sources": [
+    "nisbett"
+   ]
+  },
+  {
+   "side": "caution",
+   "title": "Part scores say less than they seem",
+   "text": "Independent analyses led by Gary Canivez support the overall score more strongly than the separate Wechsler index scores.",
+   "sources": [
+    "canivez17",
+    "canivez26"
+   ]
+  },
+  {
+   "side": "support",
+   "title": "Scores are consistent",
+   "text": "Overall scores are highly reliable, and rank order holds up well over years from late adolescence onward.",
+   "sources": [
+    "sb5",
+    "breit"
+   ]
+  },
+  {
+   "side": "support",
+   "title": "They relate to schooling",
+   "text": "Large studies repeatedly link ability scores with grades and exam results.",
+   "sources": [
+    "deary",
+    "roth"
+   ]
+  },
+  {
+   "side": "support",
+   "title": "Work validity still has defenders",
+   "text": "Some personnel researchers reject the lower job-performance estimates and argue that ability tests remain strong predictors.",
+   "sources": [
+    "rejoinder"
+   ]
+  },
+  {
+   "side": "support",
+   "title": "They can find overlooked talent",
+   "text": "When every child was screened, a standard test found many capable students whom adults had not referred. The test helped once access was fair.",
+   "sources": [
+    "card"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "sb5",
+   "citation": "Roid, G. H. Stanford-Binet Intelligence Scales, Fifth Edition (SB5). Publisher product page, PAR.",
+   "url": "https://parinc.com/products/SB5",
+   "published": "2003"
+  },
+  {
+   "id": "winter",
+   "citation": "Winter, Trudel & Kaufman (2024). Wait, Where’s the Flynn Effect on the WAIS-5? Journal of Intelligence, 12(11), 118.",
+   "doi": "doi:10.3390/jintelligence12110118",
+   "url": "https://doi.org/10.3390/jintelligence12110118",
+   "published": "2024"
+  },
+  {
+   "id": "canivez26",
+   "citation": "Canivez et al. (2026). Construct Validity of the WAIS-5: Complementary Exploratory and Confirmatory Factor Analyses of the 20 Primary and Secondary Subtests.",
+   "url": "https://www.ux1.eiu.edu/~glcanivez/Adobe%20pdf/Publications-Papers/Canivez%20et%20al.%20(2026,%20February)%20Construct%20Validity%20of%20the%20WAIS-5%20(with%20Appendix).pdf",
+   "published": "2026"
+  },
+  {
+   "id": "canivez17",
+   "citation": "Canivez, Watkins & Dombrowski (2017). Structural Validity of the Wechsler Intelligence Scale for Children–Fifth Edition: Confirmatory Factor Analyses With the 16 Primary and Secondary Subtests.",
+   "url": "https://www.ux1.eiu.edu/~glcanivez/Adobe%20pdf/Publications-Papers/Canivez,%20Watkins,%20&%20Dombrowski%20(2017)%20WISC-V%20CFA.pdf",
+   "published": "2017"
+  },
+  {
+   "id": "baum",
+   "citation": "Baum, Shear, Howe & Bishop (2015). A comparison of WISC-IV and SB-5 intelligence scores in adolescents with autism spectrum disorder. Autism.",
+   "doi": "doi:10.1177/1362361314554920",
+   "url": "https://doi.org/10.1177/1362361314554920",
+   "published": "2015"
+  },
+  {
+   "id": "teens",
+   "citation": "Assessing Intellectual Functioning in Young Adolescents: How do the WISC-IV and SB5 Compare? (2012). Journal of Psychologists and Counsellors in Schools.",
+   "url": "https://www.cambridge.org/core/journals/journal-of-psychologists-and-counsellors-in-schools/article/assessing-intellectual-functioning-in-young-adolescents-how-do-the-wisciv-and-sb5-compare/FE86B29BC60AC94788CC797C0E24D0A6",
+   "published": "2012"
+  },
+  {
+   "id": "icar16",
+   "citation": "An Examination of the Convergent Validity of the ICAR16 and WAIS-IV (2020). Journal of Psychoeducational Assessment.",
+   "doi": "doi:10.1177/0734282920943455",
+   "url": "https://doi.org/10.1177/0734282920943455",
+   "published": "2020"
+  },
+  {
+   "id": "silverman",
+   "citation": "Silverman, Miezejeski, Ryan, Zigman, Krinsky-McHale & Urv (2010). Stanford-Binet and WAIS IQ Differences and Their Implications for Adults with Intellectual Disability. Intelligence, 38(2), 242–248.",
+   "doi": "doi:10.1016/j.intell.2009.12.005",
+   "url": "https://doi.org/10.1016/j.intell.2009.12.005",
+   "published": "2010"
+  },
+  {
+   "id": "trahan",
+   "citation": "Trahan, Stuebing, Fletcher & Hiscock (2014). The Flynn Effect: A Meta-Analysis. Psychological Bulletin, 140(5), 1332–1360.",
+   "doi": "doi:10.1037/a0037173",
+   "url": "https://doi.org/10.1037/a0037173",
+   "published": "2014"
+  },
+  {
+   "id": "breit",
+   "citation": "Breit, Scherrer, Tucker-Drob & Preckel (2024). The Stability of Cognitive Abilities: A Meta-Analytic Review of Longitudinal Studies. Psychological Bulletin, 150(4), 399–439.",
+   "doi": "doi:10.1037/bul0000425",
+   "url": "https://doi.org/10.1037/bul0000425",
+   "published": "2024"
+  },
+  {
+   "id": "ritchie",
+   "citation": "Ritchie & Tucker-Drob (2018). How Much Does Education Improve Intelligence? A Meta-Analysis. Psychological Science, 29(8), 1358–1369.",
+   "doi": "doi:10.1177/0956797618774253",
+   "url": "https://doi.org/10.1177/0956797618774253",
+   "published": "2018"
+  },
+  {
+   "id": "card",
+   "citation": "Card & Giuliano (2016). Universal screening increases the representation of low-income and minority students in gifted education. PNAS, 113(48), 13678–13683.",
+   "doi": "doi:10.1073/pnas.1605043113",
+   "url": "https://doi.org/10.1073/pnas.1605043113",
+   "published": "2016"
+  },
+  {
+   "id": "nber",
+   "citation": "National Bureau of Economic Research (2015). Who Gets into Gifted and Talented Education Programs? NBER Digest.",
+   "url": "https://nber.org/digest/nov15/w21519.html",
+   "published": "2015"
+  },
+  {
+   "id": "dickens",
+   "citation": "Dickens & Flynn (2006). Black Americans Reduce the Racial IQ Gap: Evidence From Standardization Samples. Psychological Science, 17(10), 913–920.",
+   "doi": "doi:10.1111/j.1467-9280.2006.01802.x",
+   "url": "https://doi.org/10.1111/j.1467-9280.2006.01802.x",
+   "published": "2006"
+  },
+  {
+   "id": "dickensr",
+   "citation": "Dickens & Flynn (2006). Common Ground and Differences (reply to Rushton and Jensen). Psychological Science.",
+   "url": "https://www.brookings.edu/wp-content/uploads/2016/07/20060619_response.pdf",
+   "published": "2006"
+  },
+  {
+   "id": "deary",
+   "citation": "Deary, Strand, Smith & Fernandes (2007). Intelligence and educational achievement. Intelligence, 35(1), 13–21.",
+   "doi": "doi:10.1016/j.intell.2006.02.001",
+   "url": "https://doi.org/10.1016/j.intell.2006.02.001",
+   "published": "2007"
+  },
+  {
+   "id": "roth",
+   "citation": "Roth, Becker, Romeyke, Schäfer, Domnick & Spinath (2015). Intelligence and school grades: A meta-analysis. Intelligence, 53, 118–137.",
+   "published": "2015"
+  },
+  {
+   "id": "sackett",
+   "citation": "Sackett, Demeke, Bazian, Griebie, Priest & Kuncel (2023). A Contemporary Look at the Relationship Between General Cognitive Ability and Job Performance. Journal of Applied Psychology.",
+   "doi": "doi:10.1037/apl0001159",
+   "url": "https://doi.org/10.1037/apl0001159",
+   "published": "2023"
+  },
+  {
+   "id": "rejoinder",
+   "citation": "A response to speculations about concurrent validities in selection: Implications for cognitive ability (2023). Industrial and Organizational Psychology.",
+   "url": "https://www.cambridge.org/core/product/5C25EFD82F603039E111FFAF299B1B0F/core-reader",
+   "published": "2023"
+  },
+  {
+   "id": "richardson",
+   "citation": "Richardson & Norgate (2015). Does IQ Really Predict Job Performance? Applied Developmental Science, 19(3), 153–169.",
+   "doi": "doi:10.1080/10888691.2014.983635",
+   "url": "https://doi.org/10.1080/10888691.2014.983635",
+   "published": "2015"
+  },
+  {
+   "id": "nisbett",
+   "citation": "Nisbett, Aronson, Blair, Dickens, Flynn, Halpern & Turkheimer (2012). Intelligence: New Findings and Theoretical Developments. American Psychologist, 67(2), 130–159.",
+   "doi": "doi:10.1037/a0026699",
+   "url": "https://doi.org/10.1037/a0026699",
+   "published": "2012"
+  },
+  {
+   "id": "fischer",
+   "citation": "Fischer, Hout, Sánchez Jankowski, Lucas, Swidler & Voss (1996). Inequality by Design: Cracking the Bell Curve Myth. Princeton University Press.",
+   "url": "https://sociology.berkeley.edu/node/15797",
+   "published": "1996"
+  },
+  {
+   "id": "icar",
+   "citation": "Condon & Revelle (2016). Selected ICAR Data from the SAPA-Project: Development and Initial Validation of a Public-Domain Measure. Journal of Open Psychology Data, 4, e1. Open data, CC BY 4.0.",
+   "doi": "doi:10.5334/jopd.25",
+   "url": "https://doi.org/10.5334/jopd.25",
+   "published": "2016"
+  }
+ ]
+}

@@ -1,8 +1,24 @@
 {
  "schema_version": "1.0.0",
- "dataset_version": "2026-12-29",
+ "dataset_version": "2026-12-29.1",
  "last_reviewed": "2026-12-29",
  "last_reviewed_display": "December 29, 2026",
+ "revisions": [
+  {
+   "version": "2026-12-29.1",
+   "date": "2026-12-29",
+   "type": "wording",
+   "summary": "Replaced the explanation of squared correlations in the use case 'Scores leave a lot unexplained'. No benchmark figures, citations or sources changed.",
+   "previous_version": "2026-12-29",
+   "previous_snapshot": "versions/benchmarks-2026-12-29.json"
+  },
+  {
+   "version": "2026-12-29",
+   "date": "2026-12-29",
+   "type": "initial",
+   "summary": "First published version."
+  }
+ ],
  "scope": "Summary statistics from published sources. Contains no test items, norm tables, individual records or OLI-OOP results. Selected sources, not a systematic review.",
  "oli_status": {
   "participant_data_available": false,
@@ -29,7 +45,7 @@
   {
    "title": "Scores leave a lot unexplained",
    "compare": ".54 with school grades, .22 with job performance",
-   "gap": "Squared, those links account for about 29% and 5% of the differences between people.",
+   "gap": "These published correlations use different methods, including corrections for measurement limitations. Their squares are mathematical illustrations, not directly comparable raw explained variance or evidence of causation.",
    "use": "For researchers: test whether observed reasoning, persistence and judgment add anything beyond a score.",
    "sources": [
     "roth",
