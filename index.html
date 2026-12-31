@@ -25,6 +25,7 @@ section{padding-block:clamp(50px,7vw,88px)}.two,.grid{display:grid;gap:30px 48px
 .voice blockquote{margin:0 0 18px;font:400 clamp(22px,3vw,34px)/1.28 Georgia,serif;text-wrap:balance}.voice figcaption b{display:block;font:700 21px Georgia,serif}.voice figcaption span{display:block;font-size:14.5px;color:var(--muted)}.voice figcaption p{font-size:15.5px;margin:8px 0 0}
 .voice-ctl{display:flex;gap:10px;margin-top:26px;align-items:center}.voice-ctl[hidden]{display:none}.voice-ctl button{min-height:44px;min-width:44px;padding:0 16px;border:1px solid var(--green);background:transparent;color:var(--green);font:700 14px system-ui,sans-serif;border-radius:3px;cursor:pointer}.voice-ctl button:hover{background:var(--green);color:var(--ivory)}.voice-ctl button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.voices-note{font-size:14px;color:var(--muted);margin-top:22px}
 @media(max-width:760px){.js .voice{align-items:start}.voice{grid-template-columns:1fr;gap:18px;align-content:start}.voice-pic{width:120px;height:145px;font-size:42px}}
+.voice-pic{position:relative;overflow:hidden}.voice-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1) contrast(1.05)}
 @media(prefers-reduced-motion:reduce){.js .voice,.js .voice.on{transition:none}}
 @media print{#voices{display:none!important}}
 </style>
@@ -33,36 +34,36 @@ section{padding-block:clamp(50px,7vw,88px)}.two,.grid{display:grid;gap:30px 48px
 <main id="main"><div class="hero"><div class="in"><div><span class="eyebrow">Research-first technology · OLI + OOP</span><h1>Potential takes<br>many forms.</h1><p>A research-first digital platform exploring how structured conversations and repeated observations may help researchers understand overlooked human capabilities.</p><div class="status">PRIVATE RESEARCH PROTOTYPE · NO PARTICIPANT ENROLLMENT</div><div><a class="btn" href="#session">Explore the concept</a><a class="btn alt" href="#company">Company overview</a></div></div><div class="hero-art" aria-hidden="true"><div class="mark"><svg viewBox="0 0 100 100" role="img" aria-label="Open dimensional gold prism with ivory point"><defs><linearGradient id="a2" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#FFE18C"/><stop offset="1" stop-color="#C4923A"/></linearGradient><linearGradient id="b2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C4923A"/><stop offset="1" stop-color="#FFE18C"/></linearGradient></defs><rect width="100" height="100" rx="23" fill="#022C1E"/><path d="M20 26 30 18 30 75 20 82Z" fill="url(#a2)"/><path d="M30 18 82 45 71 51 30 31Z" fill="url(#b2)"/><path d="M20 82 30 75 66 56 75 62 30 89Z" fill="url(#b2)"/><path d="M30 31 36 35 36 71 30 75Z" fill="#9B6824"/><path d="M71 51 82 45 82 51 71 57Z" fill="#A36E27"/><path d="M30 89 75 62 75 67 30 94Z" fill="#906021"/><circle cx="77" cy="23" r="6" fill="#FFF8E9"/></svg></div></div></div></div>
 <section class="sand" id="voices" aria-label="Quotes from overlooked people"><div class="in"><span class="eyebrow">Overlooked, then recognized</span><h2>Potential is easy to miss.</h2>
 <div class="voices-stage"><figure class="voice">
-<!-- Photo: replace the initials with <img src="people/darwin.jpg" alt="Portrait of Charles Darwin"> -->
-<div class="voice-pic" aria-hidden="true">CD</div>
+<!-- Photo: add the file people/darwin.jpg and it replaces the initials -->
+<div class="voice-pic"><span aria-hidden="true">CD</span><img src="people/darwin.jpg" alt="Portrait of Charles Darwin" onerror="this.remove()"></div>
 <div><blockquote>“I was considered by all my masters and by my father as a very ordinary boy, rather below the common standard in intellect.”</blockquote><figcaption><b>Charles Darwin</b><span>1809–1882 · Naturalist</span><span>From his autobiography, written in 1876</span><p>He went on to set out the theory of evolution by natural selection.</p></figcaption></div></figure>
 <figure class="voice">
-<!-- Photo: replace the initials with <img src="people/faraday.jpg" alt="Portrait of Michael Faraday"> -->
-<div class="voice-pic" aria-hidden="true">MF</div>
+<!-- Photo: add the file people/faraday.jpg and it replaces the initials -->
+<div class="voice-pic"><span aria-hidden="true">MF</span><img src="people/faraday.jpg" alt="Portrait of Michael Faraday" onerror="this.remove()"></div>
 <div><blockquote>“Nothing is too wonderful to be true, if it be consistent with the laws of nature.”</blockquote><figcaption><b>Michael Faraday</b><span>1791–1867 · Physicist and chemist</span><span>Laboratory journal, March 19, 1849</span><p>A bookbinder’s apprentice with little formal schooling, he discovered electromagnetic induction.</p></figcaption></div></figure>
 <figure class="voice">
-<!-- Photo: replace the initials with <img src="people/gogh.jpg" alt="Portrait of Vincent van Gogh"> -->
-<div class="voice-pic" aria-hidden="true">VG</div>
+<!-- Photo: add the file people/gogh.jpg and it replaces the initials -->
+<div class="voice-pic"><span aria-hidden="true">VG</span><img src="people/gogh.jpg" alt="Portrait of Vincent van Gogh" onerror="this.remove()"></div>
 <div><blockquote>“For the great doesn’t happen through impulse alone, and is a succession of little things that are brought together.”</blockquote><figcaption><b>Vincent van Gogh</b><span>1853–1890 · Painter</span><span>Letter to his brother Theo, October 22, 1882 (translated)</span><p>He sold very little in his lifetime. Wide recognition came after his death.</p></figcaption></div></figure>
 <figure class="voice">
-<!-- Photo: replace the initials with <img src="people/pasteur.jpg" alt="Portrait of Louis Pasteur"> -->
-<div class="voice-pic" aria-hidden="true">LP</div>
+<!-- Photo: add the file people/pasteur.jpg and it replaces the initials -->
+<div class="voice-pic"><span aria-hidden="true">LP</span><img src="people/pasteur.jpg" alt="Portrait of Louis Pasteur" onerror="this.remove()"></div>
 <div><blockquote>“In the fields of observation, chance favors only the prepared mind.”</blockquote><figcaption><b>Louis Pasteur</b><span>1822–1895 · Chemist and microbiologist</span><span>Lecture at Lille, December 7, 1854 (translated)</span><p>A tanner’s son, he helped establish the germ theory of disease.</p></figcaption></div></figure>
 <figure class="voice">
-<!-- Photo: replace the initials with <img src="people/cantor.jpg" alt="Portrait of Georg Cantor"> -->
-<div class="voice-pic" aria-hidden="true">GC</div>
+<!-- Photo: add the file people/cantor.jpg and it replaces the initials -->
+<div class="voice-pic"><span aria-hidden="true">GC</span><img src="people/cantor.jpg" alt="Portrait of Georg Cantor" onerror="this.remove()"></div>
 <div><blockquote>“The essence of mathematics lies in its freedom.”</blockquote><figcaption><b>Georg Cantor</b><span>1845–1918 · Mathematician</span><span>From his 1883 work on the theory of sets (translated)</span><p>His ideas about infinity met strong opposition before becoming part of modern mathematics.</p></figcaption></div></figure>
 <figure class="voice">
-<!-- Photo: replace the initials with <img src="people/ramanujan.jpg" alt="Portrait of Srinivasa Ramanujan"> -->
-<div class="voice-pic" aria-hidden="true">SR</div>
+<!-- Photo: add the file people/ramanujan.jpg and it replaces the initials -->
+<div class="voice-pic"><span aria-hidden="true">SR</span><img src="people/ramanujan.jpg" alt="Portrait of Srinivasa Ramanujan" onerror="this.remove()"></div>
 <div><blockquote>“I have not trodden through the conventional regular course which is followed in a university course, but I am striking out a new path for myself.”</blockquote><figcaption><b>Srinivasa Ramanujan</b><span>1887–1920 · Mathematician</span><span>Letter to G. H. Hardy, January 16, 1913</span><p>Largely self-taught, he was working as a clerk in Madras when he wrote to Hardy at Cambridge.</p></figcaption></div></figure>
 <figure class="voice">
-<!-- Photo: replace the initials with <img src="people/mendel.jpg" alt="Portrait of Gregor Mendel"> -->
-<div class="voice-pic" aria-hidden="true">GM</div>
+<!-- Photo: add the file people/mendel.jpg and it replaces the initials -->
+<div class="voice-pic"><span aria-hidden="true">GM</span><img src="people/mendel.jpg" alt="Portrait of Gregor Mendel" onerror="this.remove()"></div>
 <div><blockquote>“It requires indeed some courage to undertake a labour of such far-reaching extent.”</blockquote><figcaption><b>Gregor Mendel</b><span>1822–1884 · Friar and botanist</span><span>“Experiments in Plant Hybridization,” 1866 (translated)</span><p>His work on inheritance went largely unnoticed until 1900, years after his death.</p></figcaption></div></figure>
 <figure class="voice">
-<!-- Photo: replace the initials with <img src="people/semmelweis.jpg" alt="Portrait of Ignaz Semmelweis"> -->
-<div class="voice-pic" aria-hidden="true">IS</div>
+<!-- Photo: add the file people/semmelweis.jpg and it replaces the initials -->
+<div class="voice-pic"><span aria-hidden="true">IS</span><img src="people/semmelweis.jpg" alt="Portrait of Ignaz Semmelweis" onerror="this.remove()"></div>
 <div><blockquote>“When I look back upon the past, I can only dispel the sadness which falls upon me by gazing into that happy future when the infection will be banished.”</blockquote><figcaption><b>Ignaz Semmelweis</b><span>1818–1865 · Physician</span><span>Foreword to his 1861 book on childbed fever (translated)</span><p>He showed that handwashing by doctors prevented deaths. Wide acceptance came only years after he died.</p></figcaption></div></figure>
 </div>
 <div class="voice-ctl" hidden><button type="button" data-v="prev" aria-label="Previous quote">Back</button><button type="button" data-v="play">Pause</button><button type="button" data-v="next" aria-label="Next quote">Next</button></div>
