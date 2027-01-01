@@ -69,6 +69,6 @@ page = f'''<!DOCTYPE html>
   </div>
 </section>
 <section class="sand" id="sources"><div class="in"><h2>Sources</h2><p>Last reviewed {e(d["last_reviewed_display"])}. This is a selected set, not a systematic review. Corrections are welcome at <a href="mailto:stevenhewlett@oli-oop.com">stevenhewlett@oli-oop.com</a>.</p><ol class="refs">{"".join(cite(s["id"], s) for s in d["sources"])}</ol><p>Test names are trademarks of their owners. OLI-OOP is not affiliated with or endorsed by any test publisher or author listed.</p></div></section></main>
-<footer class="footer"><div class="in"><p>OLI-OOP · Steven Hewlett Jr Holdings LLC · Informational research prototype</p><p><a href="../#company">Company overview</a> · <a href="../#privacy">Privacy</a> · <a href="../#contact">Contact</a></p></div></footer></body></html>
+<footer class="footer"><div class="in"><p>OLI-OOP · Steven Hewlett Jr. Holdings, LLC · Informational research prototype</p><p><a href="../#company">Company overview</a> · <a href="../#privacy">Privacy</a> · <a href="../#contact">Contact</a></p></div></footer></body></html>
 '''
 (R/'evidence/index.html').write_text(page, encoding='utf-8')
